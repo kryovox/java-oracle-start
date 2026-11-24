@@ -1,0 +1,73 @@
+{
+  "student": "Миллер",
+  "group": "11/1-РПО-26/1",
+  "course": "Java + Oracle · Практикум 03–04",
+  "autoPoints": 0,
+  "autoMax": 9.5,
+  "manualMax": 0.5,
+  "passed": 0,
+  "autoTotal": 6,
+  "review": 0,
+  "manualTotal": 1,
+  "failed": 2,
+  "unchecked": 5,
+  "canceled": 0,
+  "tasks": [
+    {
+      "id": "1.1",
+      "title": "Подготовьте текст команды",
+      "kind": "code",
+      "status": "failed",
+      "points": 0,
+      "maxPoints": 1.5
+    },
+    {
+      "id": "1.2",
+      "title": "Определите тариф и команду",
+      "kind": "code",
+      "status": "failed",
+      "points": 0,
+      "maxPoints": 1.5
+    },
+    {
+      "id": "2.1",
+      "title": "Счётчик и накопитель",
+      "kind": "code",
+      "status": "unchecked",
+      "points": 0,
+      "maxPoints": 1.5
+    },
+    {
+      "id": "3.1",
+      "title": "Заполните и обработайте массив",
+      "kind": "code",
+      "status": "unchecked",
+      "points": 0,
+      "maxPoints": 2
+    },
+    {
+      "id": "3.2",
+      "title": "Вынесите вычисления в методы",
+      "kind": "code",
+      "status": "unchecked",
+      "points": 0,
+      "maxPoints": 2
+    },
+    {
+      "id": "3.3",
+      "title": "Найдите первое совпадение",
+      "kind": "code",
+      "status": "unchecked",
+      "points": 0,
+      "maxPoints": 1
+    },
+    {
+      "id": "4.1",
+      "title": "Мини-код-ревью: границы и методы",
+      "kind": "analysis",
+      "status": "unchecked",
+      "points": 0,
+      "maxPoints": 0.5
+    }
+  ]
+}
