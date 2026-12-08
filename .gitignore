@@ -1,9 +1,0 @@
-*.class
-.idea/
-*.iml
-out/
-target/
-.env
-.env.*
-*.pem
-*.log
