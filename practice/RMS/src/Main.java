@@ -2,9 +2,13 @@ public class Main {
     public static void main(String[] args) {
         Customer anna = new Customer(1, "Anna");
         Customer max = new Customer(2, "Max", "1234567890");
-        Request first = new Request(101, "Laptop repair", anna);
-        Request second = new Request(102, "Install Java", anna);
-        Request third = new Request(103, "Check network", max);
+        RepairRequest first = new RepairRequest(101, "Laptop repair",
+                anna, "Laptop", "No boot");
+        SoftwareRequest second = new SoftwareRequest(102, "Install Java",
+                anna, "Java", "25");
+        NetworkRequest third = new NetworkRequest(103, "Check network",
+                max, "192.0.2.10", "Lab 1");
+
 
         System.out.println(anna.describe(true));
         System.out.println("Phone updated: "
